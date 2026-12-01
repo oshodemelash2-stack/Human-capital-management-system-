@@ -1,0 +1,6 @@
+{
+  "name": "Getasew Investment Group - EIMS & Corporate Portal",
+  "description": "Comprehensive corporate portal and Employee Information Management System (EIMS) for Getasew Investment Group, featuring role-based workflows, KPI evaluation, digital permissions, contracts, and organizational governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
